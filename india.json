@@ -1,0 +1,26 @@
+[
+  {
+    "name": "British Indian Ocean Territory",
+    "capital": "Diego Garcia",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "population": 3000,
+    "area_km2": 60,
+    "languages": "English",
+    "currencies": "United States dollar ($)",
+    "flag_url": "https://flagcdn.com/w320/io.png",
+    "borders": "None"
+  },
+  {
+    "name": "India",
+    "capital": "New Delhi",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "population": 1380004385,
+    "area_km2": 3287590,
+    "languages": "Hindi, English",
+    "currencies": "Indian rupee (₹)",
+    "flag_url": "https://flagcdn.com/w320/in.png",
+    "borders": "AFG, BGD, BTN, MMR, CHN, NPL, PAK, LKA"
+  }
+]
